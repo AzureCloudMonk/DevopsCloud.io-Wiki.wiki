@@ -1,0 +1,447 @@
+Welcome to the DevopsCloud.io-Wiki wiki!
+
+----
+==Expertise==
+
+See also [[DevOps deployment navbar]]
+
+* This Wiki page [[Repo]]: https://github.com/AzureCloudMonk/DevopsCloud.io-Wiki
+
+* https://github.com/AzureCloudMonk/CloudMonk.io-Wiki
+
+* [[Mind map]] - [[Mindmap]] - [[Mind-map]]
+
+* [[The Checklist Manifesto - How to Get Things Right]] ([[The Checklist Manifesto]]) by Atul Gawande, 2010, 6 hours and 9 minutes on [[Audible]], 225 pages
+
+
+[[Cloud Monk]]'s [[studies]] have focused on:
+
+
+
+* '''[[Kubernetes]]-[[K8S]] [[Container orchestration]] - [[kOps]] - [[Kubernetes operations]]:''' [[Azure Kubernetes]] ([[AKS]]), [[AWS Kubernetes]] ([[EKS]]), [[GCP Kubernetes]]
+** [[Docker]], [[Podman]], [[containerd]], [[LXC]] - [[Linux Containers]] - [[LinuxContainers.org]]
+** [[IaC]] - [[Infrastructure as Code]] - [[IaC Infrastructure as Code]]: [[YAML]] and [[HashiCorp Configuration Language]] ([[HCL]])
+** [[GitOps]]-[[IaC]] using [[Terraform]]-[[Ansible]] and [[Jenkins X]] with [[ArgoCD]] for [[Kubernetes continuous delivery]] and [[Cloud Native CI-CD]] with [[Tekton]]
+** [[Kubernetes manifest]]
+** [[Repositories]]:
+*** [[Container repository]] - [[Container image repository]] [[Image repository]] - [[Artifact repository]]: [[Helm]] -  [[Artifact Hub for Kubernetes]], [[Docker Hub]]
+*** [[Package managers]] - [[Build tools]] - [[Software repositories]] - [[Package repositories]]:
+**** [[GitHub]] - [[GitLab]] - [[BitBucket]], [[Windows Package Manager]]-[[winget]] - [[Chocolatey]] - [[Homebrew]] - [[Snap package manager]] - [[Debian]]-[[Ubuntu]] [[Advanced Package Tool]] [[APT]] - [[RPM Package Manager]]- [[Fedora DNF]]-[[DNF]]-[[YUM]] - [[Synaptic]]-[[GNOME Software]]-[[PackageKit]]-[[deb]], [[pkgs.org Linux packages]]
+**** [[NPM]], [[PyPi]],  [[Maven]] ([[Maven.org]] [[Maven Central Repository]], [[MvnRepository.org]]), [[Gradle]], [[NuGet]], [[RubyGems]]
+**** [[JFrog Artifactory]] ([[JFrog]] [[Artifactory]]), [[Sonatype nexus repository oss]] ([[Sonatype]] [[nexus repository]], [[repository oss]])
+** [[Deploying JavaScript Apps to Kubernetes]], [[Deploying Java APIs to Kubernetes]], [[Deploying Python APIs to Kubernetes]]
+** [[KIND - Kubernetes in Docker]] - [[KIND]] - [[Kubernetes in Docker]]
+** [[K8s tools]] - [[Kubernetes tools]]: [[kubectl]]
+** [[Kubernetes Operators]] - [[Operator pattern]] - [[Kubernetes operator pattern]]
+** [[Kubernetes CRD]] - [[Kubernetes Custom Resource Definition]] - [[CRD]] - [[Custom Resource Definition]] - [[Kubernetes CRD - Custom Resource Definition]]
+
+
+* '''[[Event-driven]] [[Reactive Web development]] and [[Cloud Native Microservices]] and [[APIs]]''':
+** [[TypeScript]]-[[Angular]] with [[RX.js]] ([[Reactive JavaScript]], [[Reactive TypeScript]], [[Reactive Angular]])
+** [[Node.js]]-[[Deno]] [[JavaScript Runtimes]], [[Server-side JavaScript]], [[Full stack JavaScript]], [[Full stack Web development]]
+** [[Web APIs]] ([[Express.js]] - [[Nest.js]], [[REST API]], [[Postman]]-[[OpenAPI]]-[[Swagger]], [[gRPC]]-[[GraphQL]]-[[Apollo]])
+** [[Serverless]] - [[FaaS]]-[[Functions as a Service]]: [[Serverless JavaScript]]: [[Azure Functions]], [[AWS Lambda]], [[Google Cloud Functions]] ([[GCP Functions]])
+** [[Databases]] and [[ORMs]]: [[TSOrm]], [[PostgreSQL]], [[MongoDB]], [[Kafka]], [[Cassandra]]
+** [[Cloud Native Microservices]]:
+*** [[Well-versed]] in [[JavaScript microservices]], [[TypeScript microservices]], [[Angular microservices]], [[Azure microservices]], [[Kubernetes microservices]]
+*** [[Notions of]]: [[Java microservices]], [[Spring microservices]], [[Spring Boot microservices]], [[Spring Cloud microservices]], [[Python microservices]] - [[Django microservices]] - [[Flask microservices]]
+** [[TDD]] - [[Test-Driven Development]] - [[JavaScript TDD]] - [[JavaScript testing]] - [[JavaScript automated testing]], [[Python TDD]] - [[Python testing]] - [[Python automated testing]]
+** [[JavaScript algorithms]] - [[TypeScript algorithms]]
+*** [[Notions of]]: [[Python algorithms]] - [[Java algorithms]]
+** [[JavaScript data structures]] - [[TypeScript data structures]]
+*** [[Notions of]]: [[Python data structures]] - [[Java data structures]]
+** [[JavaScript design patterns]] - [[TypeScript design patterns]]
+*** [[Notions of]]: [[Python design patterns]] - [[Java design patterns]]
+
+* '''[[Development environment]] - [[Developer tooling]] - [[DevOps CI-CD toolchain]]:''' 
+* [[JavaScript Development environment]] - [[JavaScript Developer tooling]] - [[JavaScript tooling]] - [[JavaScript DevOps CI-CD toolchain]]
+* [[TypeScript Development environment]] - [[TypeScript developer tooling]] - [[TypeScript DevOps CI-CD toolchain]]
+* [[Python Development environment]] - [[Python developer tooling]] - [[Python tooling]] - [[Python DevOps CI-CD toolchain]]
+* [[Java development environment]] - [[Java developer tooling]] - [[Java DevOps CI-CD toolchain]]
+* [[Kotlin dDevelopment environment]] - [[Kotlin developer tooling]] - [[Kotlin tooling]]- [[Kotlin DevOps CI-CD toolchain]]
+* [[C Sharp dot net development environment - C# .NET development environment]] - [[C Sharp dot net developer tooling | C# .NET developer tooling]] - [[C Sharp dot net tooling | C# .NET tooling]] - [[C Sharp dot net DevOps CI-CD toolchain | [[C# .NET DevOps CI-CD toolchain]]]]
+
+
+* [[development environment]] - [[developer tooling]] - [[developer tool]] - [[tooling]] - [[toolchain]] - [[developer toolchain]] - [[CI-CD toolchain]], [[CI-CD tooling]], [[DevOps CI-CD toolchain]], 
+
+
+* 1. [[JavaScript tooling]], 2. [[TypeScript]], 3. [[Functional Python]]
+** 4. [[Java]], 5. [[Kotlin]], 6. [[Functional C Sharp dot net | Functional C# .NET]], 7. [[Golang]], 8. [[Scala]], 9. [[Rust]]
+* [[JetBrains IDEs]]: [[IntelliJ]], [[WebStorm]], [[PyCharm]]
+* [[Visual Studio 2019]], [[Visual Studio 2022]]
+* [[Visual Studio Code]] ([[VS Code]] - [[VSCode]])
+
+* [[PostMan]] and [[Swagger Tools]]
+
+* '''[[Functional programming]]:''' 1. [[Functional JavaScript]], 2. [[Functional TypeScript]], 3. [[Functional Python]]
+** 4. [[Functional Java]] with [[Java Lambdas]] and [[Java Streams]], 5. [[Functional Kotlin]], 6. [[Functional C Sharp | Functional C#]], 7. [[Functional Golang]], 8. [[Functional Scala]], 9. [[Functional Rust]]
+
+* '''[[Linux]]:''' [[SELinx]], [[Ubuntu]]-[[Debian]] and [[RHEL]]-[[CentOS]]-[[Fedora]]
+* '''[[Python]]:''' [[Python DevOps]], [[Python CI-CD]]
+* '''[[Golang]]:''' [[Golang DevOps]], [[Golang CI-CD]]
+
+
+
+----
+
+
+* [[DevOps]] - [[Agile]]-[[Scrum]]-[[Kanban]]-[[Lean]]-[[XP]] ([[Extreme Programming]])
+
+
+* [[Debian]]-[[Ubuntu]] / [[Fedora]]-[[CentOS]]-[[Oracle Linux]]-[[RHEL]] / [[openSUSE]] / [[Alpine Linux]]
+** [[Linux configuration scripts]]
+* [[K8S]] via [[KiND]] ([[Kubernetes in Docker]]), [[minikube]], [[kubectl]], [[docker]], [[podman]]
+* [[Windows Server 2022]] via [[PowerShell]] and [[Windows containers]]
+
+
+==Automation==
+* [[Automation]] - [[Cloud automation]] - [[DevOps automation]] starts with [[source control]], [[scripting]] ([[Bash scripting]], [[Python scripting]] , [[PowerShell scripting]], [[Golang scripting]]
+
+==Kotlin scripting==
+* [[Kotlin scripting]] - [[kts]] [[scripting in Kotlin]]
+** "Simply write top-level executable code inside a file with [[.kts extension]] and run it with the [[kotlinc]] as described in the documentation. That's also the format of [[Gradle build files]] that are used in combination with the [[Gradle Kotlin DSL]] like this [[gradle.build.kts]]." - https://kotlinexpertise.com/run-kotlin-scripts-from-kotlin-programs
+** "Lately, I started replacing my [[Bash scripts]] and [[Python scripts]] with [[Kotlin script]] and I’m [[loving Kotlin]] even more" - https://mbonnin.medium.com/may-2020-the-state-of-kotlin-scripting-99cb6cc57db1
+*** "[[Kotlin Scripting]] is explained by a [[KEEP]] ([[Kotlin Enhancement and Evolution Process]]) document. The KEEP contains the whole proposal in a whooping 900 lines of [[markdown]]."
+* [[Kscript]] - https://github.com/holgerbrandl/kscript - Enhanced scripting support for Kotlin on [[*nix]]-based systems.
+
+
+===Python scripting===
+[[Python scripting]] 
+
+===Bash scripting===
+[[Bash scripting]]
+
+
+===PowerShell scripting===
+[[PowerShell scripting]]
+
+
+===Golang scripting===
+[[Golang scripting]]
+
+
+
+==Version Control via Git-GitHub==
+* [[Version control]] via [[Git]] and [[GitHub]]
+** [[GitHub Packages]]: "Safely [[publish packages]], store your [[packages]] alongside your code, and share your packages privately with your team." 
+
+
+
+
+==GitOps==
+* [[GitOps]] via [[]] - https://gitops.tech - [[versioned]] [[CI/CD]] on top of [[declarative infrastructure]] ([[idempotent]] [[IaC]] - [[versioned IaC]]. [[Continuous deployment]] for [[Cloud Native applications]]
+
+===ArgoCD===
+* [[ArgoCD]]: A [[GitOps operator]] for Kubernetes with a web interface - https://argoproj.github.io/argo-cd
+
+===JenkinsX===
+* [[JenkinsX]] rather than [[Jenkins]]: [[Continuous Delivery on Kubernetes]] with built-in GitOps - https://jenkins-x.io - GitOps based [[Tekton]] [[pipelines]]
+
+===Weaveworks Flux===
+* [[Weaveworks Flux]] - [[Flux]]: The GitOps [[Kubernetes operator]] by the creators of GitOps — [[Weaveworks]] - https://fluxcd.io/docs - https://github.com/fluxcd/flux
+
+====GitOps Toolkit====
+* [[GitOps Toolkit components]] - [[Flux GitOps Toolkit]] - [[GitOps Toolkit]]
+** [[Source Controller]]
+*** [[GitRepository CRD]]
+*** [[HelmRepository CRD]]
+*** [[HelmChart CRD]]
+*** [[Bucket CRD]]
+** [[Kustomize Controller]]
+*** [[Kustomization CRD]]
+** [[Helm Controller]]
+*** [[HelmRelease CRD]]
+** [[Notification Controller]]
+*** [[Provider CRD]]
+*** [[Alert CRD]]
+*** [[Receiver CRD]]
+** [[Image automation controllers]]
+*** [[ImageRepository CRD]]
+*** [[ImagePolicy CRD]]
+*** [[ImageUpdateAutomation CRD]]
+
+===Gitkube===
+* [[Gitkube]]: A tool for [[building Docker images]] and [[deploying Docker images]] on Kubernetes using [[git push]] - https://gitkube.sh - https://github.com/hasura/gitkube by [[Hasura]]
+
+==ChatOps==
+* [[ChatOps]] - [[Slack]], [[Microsoft Teams]]
+
+==CI/CD - Continuous Integration / Continuous Delivery-Deployment==
+* [[CI/CD]] - [[CI-CD]] via [[Azure DevOps]] - [[Jenkins X]] - [[GitHub Actions]]
+
+===Azure DevOps===
+
+===Jenkins X===
+
+===GitHub Actions===
+
+
+==Build Tools and Build Management==
+* [[Build tools]] and [[Build management]] for managing the [[build lifecycle]] of the [[SDLC]]: https://github.com/topics/build-management
+
+
+==Python Package Managers==
+* [[ package managers]] - [[ package manager]]
+
+
+==Golang Package Manager - Go modules==
+* [[ package managers]] - [[ package manager]]
+
+* [[Go modules]]
+
+* https://github.com/golang/go/wiki/Modules#are-there-always-on-module-repositories-and-enterprise-proxies
+
+
+==Swift Package Manager==
+* [[Swift package managers]] - [[Swift package manager]]
+
+* https://swift.org/package-manager - "The [[Swift Package Manager]] is a [[Swift development tool]] for managing the [[distribution]] of [[Swift code]]. It’s [[integrated]] with the [[Swift build system]] to [[automate]] the process of downloading, [[compiling Swift]], and [[linking Swift dependencies]]."
+
+* https://github.com/apple/swift-package-manager - "Swift Package Manager includes a [[build system]] that can build for [[macOS]] and [[Linux]]. Starting with [[Xcode 11]], [[Xcode]] integrates with [[SwiftPM]] to provide support for including [[Swift packages]] in [[iOS]], [[macOS]], [[watchOS]], and [[tvOS]] [[Swift applications]]."
+* https://developer.apple.com/documentation/swift_packages?changes=latest_minor
+
+==JVM Package Managers - Maven-Gradle-SBT==
+[[JVM package managers]] - [[JVM package manager]]
+* [[Java package managers]] - [[Java package manager]]: [[Maven]] and [[Gradle]]
+* [[Kotlin package managers]] - [[Kotlin package manager]]: [[Maven]] and [[Gradle]]
+* [[Scala package managers]] - [[Scala package manager]]: [[SBT]]
+
+===Maven===
+[[Maven]] - "[[Apache Maven]] is a [[software project management]] and [[comprehension tool]]. Based on the concept of a [[project object model]] ([[POM]]), Maven can manage a project's [build]], [[reporting]], and [[documentation]] from a central piece of information. Maven is typically used for [[Java]] and [[Kotlin]] projects."
+
+* https://github.com/topics/maven
+* https://github.com/search?q=maven
+* https://github.com/apache/maven
+* https://github.com/topics/maven
+* https://maven.apache.org
+* https://maven.apache.org/maven-features.html
+* https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html
+* https://maven.apache.org/guides/getting-started/index.html
+* https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html
+
+
+===Gradle===
+[[Gradle]]
+
+
+[[Kotlin DSL]]
+
+===SBT for Scala===
+
+[[SBT]] - [[Scala package manager]]
+
+
+===NuGet===
+[[NuGet]] for [[C Sharp]] [[dot NET]] - [[dot NET package manager]]
+
+* [[dot NET package managers]] - [[dot NET package manager]]
+* [[C Sharp package managers]] - [[C Sharp package manager]]
+
+===Packagist for PHP===
+[[Packagist]] for [[PHP]] - [[PHP package manager]]
+
+* [[PHP package managers]] - [[PHP package manager]]
+
+==RubyGems.org===
+[[RubyGems]] for [[Ruby]] - [[Ruby package manager]]
+
+* [[Ruby package managers]] - [[Ruby package manager]]
+
+
+==Programming Languages==
+
+===A1. Golang===
+* [[Golang]] mastery via [[GoLand]]
+** [[go install]]
+
+===A2. Python===
+* [[Python]] expert via [[PyCharm]] - [[PyCharm Professional]] and [[Anaconda (installer)]] - [[Anaconda]]
+** [[pip]]
+
+
+===A2. Java===
+* [[Java]] and [[Kotlin]] basics via [[IntelliJ]] - [[IntelliJ IDEA Ultimate]] - [[kotlinc]]
+** [[Spring Boot]] basics via [[JetBrains IntelliJ IDEA Ultimate]]
+** [[Maven]] and [[Gradle]]
+
+===A4. JavaScript===
+* [[JavaScript]] basics via [[WebStorm]]
+* https://app.pluralsight.com/library/courses/javascript-development-environment
+
+
+"[[Building a JavaScript Development Environment]]. In this course, you will explore the long list of decisions and patterns for building your own JavaScript development from scratch using modern tooling. You will get there by learning about major topics like [[transpiling]], [[bundling]], [[testing]], and [[npm scripts]] for [[Node.js automation]]. Create a rapid feedback JavaScript development experience that suits your team's unique preferences."
+
+==JavaScript DevOps==
+[[JavaScript Development Environment Starter Kit]] is a living, [[automated]], and interactive [[checklist]] for [[JavaScript development]].
+
+"Any application that ''can'' be [[written in JavaScript]], ''will'' eventually be written in JavaScript." -- [[Atwood's Law]] by [[wp>Jeff Atwood]], co-founder of [[StackOverflow]]
+
+===JavaScript Development Environment===
+
+
+===JavaScript Editors===
+
+
+===JavaScript IDES===
+
+
+===JavaScript Package Management===
+[[Package Management]] and [[Package Managers]]
+
+[[JavaScript Package Management]] and [[JavaScript Package Managers]]
+* [[NPM]] - [[Node Package Manager]]
+* [[JavaScript package security]] - [[NPM package security]] - [[npm audit]]
+
+===Development Web Server===
+[[Development Web Server]]: [[Express]], [[Express.js]], [[Apache]], [[NGINX]], [[
+
+
+
+===JavaScript Module Formats===
+
+===HTML  ===
+
+===JavaScript ===
+
+===JavaScript ===
+
+===JavaScript ===
+
+===JavaScript ===
+
+===JavaScript ===
+
+====JavaScript ====
+
+
+====JavaScript ====
+
+
+====A4. TypeScript====
+* [[TypeScript]] basics via [[WebStorm]] and [[tsc]]
+* [[React]] basics via [[WebStorm]]  https://ru.react.js.org/community/starter-kits.html
+** [[create react app]] - https://github.com/facebook/create-react-app
+
+===A5. PowerShell===
+
+
+===B1. C# .NET===
+* [[Learn C Sharp dotnet | Learn C# .NET]] basics
+
+
+===Bx. Scala 3===
+* [[Scala]] basics via [[IntelliJ]] with [[scalac]] and [[sbt]]
+
+===Bx. Rust===
+
+===Bx. C++===
+
+
+===Bx. C Language===
+
+* [[CLion]] for [[Rust]] basics via [[rustup]], [[rustc]] - [[cargo]] and for [[C plus plus | C++]] and [[C language | C]] basics via [[gcc]], [[make]]
+
+
+
+==APIs==
+* [[APIs]]: [[REST]] and [[gRPC]] - [[GraphQL]]
+
+===REST===
+
+
+===gRPC===
+
+
+===GraphQL===
+
+===Protocol Buffers===
+[[Protocol Buffers]] - [[ProtoBuf]]
+
+===Apache Avro===
+
+
+==Databases==
+* [[SQL]] with [[JetBrains DataGrip]]
+
+* [[DataGrip]] - https://jetbrains.com/datagrip via:
+** [[ORMs]]:
+*** [[SQL Alchemy]] for [[Python]] [[Django]] and [[Flaskj]]
+*** [[Hibernate]] - [[Red Hat Hibernate]] and [[Jakarta Persistence]] ([[JPA]]; formerly [[Java Persistence API]])
+*** [[Entity Framework]] for [[Dot NET]]
+** [[JDBC]], [[ODBC]]
+** [[Amazon Redshift]]
+** [[Apache Cassandra]]
+** [[Azure SQL Database]]
+** [[BigQuery]] - [[Google BigQuery]]
+** [[H2]] - [[Inmemory database]]
+** [[Microsoft SQL Server]]
+** [[MongoDB]]
+** [[MySQL]]
+** [[PostgreSQL]]
+** [[Snowflake]] - [[Amazon Snowflake]]
+** [[SQLite]]
+** [[]]
+
+
+
+* [[Kubernetes]] and [[Containers]] expert via [[Red Hat OpenShift]] and [[Azure Kubernetes]]
+** [[Container security]], [[Kubernetes security]]
+** [[Rasperry Pi Kubernetes Cluster]]
+
+
+* [[Red Hat]] and [[Ubuntu]] [[Linux]] expert
+* [[Configuration management]] via [[Chocolatey]], [[Homebrew]], [[rpm]]-[[dnf]] and [[apt]]-[[snap]]
+** [[YAML]] - [[JSON]] - [[XML]]
+* [[Terraform]] and [[Ansible]] expert for [[IaC]]
+* [[Prometheus]] and [[Nagios]] for [[Continuous monitoring]]
+* [[HashiCorp Vault]] for [[Secrets management]] and [[DevSecOps]]
+* [[HashiCorp Consul]] for [[Service mesh]]
+* [[Microservices]]
+
+==Clouds==
+* [[Azure]] via [[ARM templates]], [[Azure Cloud Shell]], [[Azure PowerShell]]
+* [[AWS]]
+* [[GCP]] - [[Google Cloud]] - [[Google Cloud Platform]]
+
+
+
+
+==AI-ML-DL and MLops==
+* [[MLOps]]
+* [[Azure ML]] - [[Azure DL]]
+* https://app.pluralsight.com/paths/skill/deploying-and-managing-microsoft-azure-ai-solutions
+* https://app.pluralsight.com/paths/skill/designing-microsoft-azure-ai-solutions
+* https://app.pluralsight.com/paths/skill/engineering-features-for-machine-learning-in-microsoft-azure
+* https://app.pluralsight.com/paths/conference/microsoft-azure-ai-conference-2019
+* https://app.pluralsight.com/paths/certificate/microsoft-exam-ai-102-designing-and-implementing-a-microsoft-azure-ai-solution
+* https://app.pluralsight.com/paths/certificate/microsoft-exam-dp-203-data-engineering-on-microsoft-azure
+
+* [[GCP ML]] - [[GCP DL]]
+* https://app.pluralsight.com/paths/certificate/digital-transformation-using-aiml-with-google-cloud-certification-path
+* https://app.pluralsight.com/paths/skill/advanced-machine-learning-on-google-cloud-platform
+* https://app.pluralsight.com/paths/certificate/preparing-for-machine-learning-with-google-cloud
+
+
+*  [[AWS ML]] - [[AWS DL]]
+* https://app.pluralsight.com/paths/skill/aws-machine-learning-ai
+
+
+* [[Cloud agnostic ML]] - [[Cloud agnostic DL]] -- [[Vendor agnostic ML]] - [[Vendor agnostic DL]] -- [[Cloud vendor agnostic ML]] - [[Cloud vendor agnostic DL]]
+* https://app.pluralsight.com/paths/skill/machine-learning-literacy
+* https://app.pluralsight.com/paths/skill/machine-learning-engineering
+
+* [[TensorFlow]] - https://app.pluralsight.com/paths/skill/tensorflow
+* [[Python ML]] - [[PyTorch]] - https://app.pluralsight.com/paths/skill/building-deep-learning-solutions-with-pytorch
+* [[SciKit-Learn]] - https://app.pluralsight.com/paths/skill/building-machine-learning-solutions-with-scikit-learn
+* [[Java ML]] - https://app.pluralsight.com/paths/skill/building-machine-learning-solutions-with-java
+
+* [[Chatbots]]
+* [[Alexa]] - [[Amazon Alexa]] - [[Alexa Skills]] - [[Amazon Alexa Skills]],  - https://app.pluralsight.com/paths/skill/build-alexa-skills-on-aws
+
+
+
+==Bug tracking and Issue tracking==
+[[Bug tracking]] and [[Issue tracking]]
+* [[Jira]] by [[Atlassian]] - [[Atlassian  Jira]] - https://github.com/go-jira/jira
+
+----
