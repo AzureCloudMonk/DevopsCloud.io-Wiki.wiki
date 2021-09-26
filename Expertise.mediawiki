@@ -1,11 +1,10 @@
-Welcome to the DevopsCloud.io-Wiki wiki!
-
 ----
 ==Expertise==
 
-See also [[DevOps deployment navbar]]
+See also [[DevOps deployment navbar]] and [[Cloud Monk's DevOps-SRE-DevTools-GitOps-Kubernetes-MLops Bibliography]]
 
-* This Wiki page [[Repo]]: https://github.com/AzureCloudMonk/DevopsCloud.io-Wiki
+* This Wiki [[Repo]]: https://github.com/AzureCloudMonk/DevopsCloud.io-Wiki
+** https://github.com/AzureCloudMonk/DevopsCloud.io-Wiki/wiki/Expertise
 
 * https://github.com/AzureCloudMonk/CloudMonk.io-Wiki
 
